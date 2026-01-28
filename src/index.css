@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-royal-gold: #D4AF37;
+  --color-royal-brown: #3E2723;
+  --color-royal-cream: #FFF8E1;
+}
